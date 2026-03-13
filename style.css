@@ -1,0 +1,99 @@
+/* ----- BODY ----- */
+body {
+    background-image: url("assets/bg.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* ----- NAVBAR ----- */
+.navbar {
+    width: 100%;
+    padding: 15px 30px;
+    background: #0f172a;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* ----- SIDEBAR ----- */
+.side-title {
+    color: #38bdf8;
+}
+
+/* ----- SEARCH BAR ----- */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.search-container input {
+    width: 60%;
+    padding: 14px;
+    font-size: 18px;
+    border-radius: 30px 0 0 30px;
+    border: none;
+    outline: none;
+}
+
+.search-container button {
+    padding: 14px 25px;
+    font-size: 18px;
+    border-radius: 0 30px 30px 0;
+    border: none;
+    cursor: pointer;
+    background: #ef4444;
+    color: white;
+}
+
+/* ----- RESULTS ----- */
+.result-title {
+    margin-left: 20px;
+    color: white;
+}
+
+/* ----- CARD ----- */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* ----- BADGES ----- */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.best {
+    background: green;
+}
+
+.average {
+    background: orange;
+}
+
+.worst {
+    background: red;
+}
